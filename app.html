@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  
+       <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body> 
+    
+    <div id="top"></div>    
+    <div id="header"></div>
+    <div id="navbar"></div>
+    <div id="hero"></div>
+    <div id="structure"></div>
+    <div id="ward-president"></div>
+    <div id="notice"></div>
+    <div id="citizen"></div>
+    <div id="forms-downloads"></div>
+    <div id="ward-profile"></div>
+    <div id="video-gallery"></div>
+    <div id="social-media"></div>
+    <div id="footer"></div>
+    
+
+     <script src="assets/js/components-loader.js"></script>
+     <script>
+    // Mobile Menu Toggle (Tailwind way)
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on links
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    }
+
+    // Smooth scroll for all anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Update current date dynamically (safe)
+    function updateDate() {
+        const dateElement = document.getElementById('currentDate');
+        if (!dateElement) return;
+
+        const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        dateElement.textContent = new Date().toLocaleDateString('en-US', options);
+    }
+    updateDate();
+
+
+    // Sticky header shadow effect
+    const header = document.querySelector('.sticky-header');
+    if (header) {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 4px 6px -1px rgba(0,0,0,0.1)';
+            } else {
+                header.style.boxShadow = '';
+            }
+        });
+    }
+</script>   
+</body>
+</html> 

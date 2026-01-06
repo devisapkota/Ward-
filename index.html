@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ward Office No. 5 - Birgunj Metropolitan City</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; height: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #1e40af; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #1e3a8a; }
+        
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Mobile Menu Animation */
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-in-out;
+        }
+        .mobile-menu.active {
+            max-height: 600px;
+        }
+        
+        /* Horizontal Scroll Container */
+        .scroll-container {
+            overflow-x: auto;
+            scrollbar-width: thin;
+            scrollbar-color: #1e40af #f1f5f9;
+        }
+        
+        /* Notice Board Blink Animation */
+        @keyframes blink {
+            0%, 50%, 100% { opacity: 1; }
+            25%, 75% { opacity: 0.7; }
+        }
+        .notice-new {
+            animation: blink 2s ease-in-out infinite;
+        }
+        
+        /* Sticky Header */
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Top Header Bar -->
+    <div id="top"></div>
+     <!-- <div class="bg-gradient-to-r from-blue-900 to-blue-800 text-white py-2 text-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-4 flex-wrap">
+                    <span class="flex items-center gap-1">
+                        <span>📅</span>
+                        <span id="currentDate">Tuesday, December 16, 2025</span>
+                    </span>
+                    <span class="hidden md:inline">🕐 10:00 AM - 5:00 PM</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <span class="hidden sm:inline">📞 051-123456</span>
+                    <span class="hidden md:inline">✉️ ward5@birgunj.gov.np</span>
+                    <button class="px-3 py-1 bg-blue-700 hover:bg-blue-600 rounded text-xs font-semibold">EN</button>
+                    <button class="px-3 py-1 hover:bg-blue-700 rounded text-xs font-semibold">नेपाली</button>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+    <!-- Main Header -->
+    <div id="header"></div>
+
+            <!-- Navigation Bar -->
+             <div id="navbar"></div>
+            <!-- <nav class="hidden lg:block py-3">
+                <ul class="flex items-center justify-center flex-wrap gap-2">
+                    <li><a href="#home" class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium">गृहपृष्ठ / Home</a></li>
+                    <li class="relative group">
+                        <button class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium flex items-center gap-1">
+                            परिचय / Introduction
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        <ul class="absolute hidden group-hover:block bg-white shadow-xl rounded-lg mt-2 py-2 w-56 z-50">
+                            <li><a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">हाम्रो बारेमा / About Us</a></li>
+                            <li><a href="#structure" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">संरचना / Structure</a></li>
+                            <li><a href="#officers" class="block px-4 py-2 text-gray-700 hover:bg-blue-50">पदाधिकारी / Officers</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#services" class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium">सेवाहरू / Services</a></li>
+                    <li><a href="#notice" class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium">सूचना / Notice</a></li>
+                    <li><a href="#forms" class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium">फारमहरू / Forms</a></li>
+                    <li><a href="#contact" class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium">सम्पर्क / Contact</a></li>
+                    <li><a href="#gallery" class="px-4 py-2 text-gray-700 hover:bg-blue-600 hover:text-white rounded transition font-medium">ग्यालेरी / Gallery</a></li>
+                </ul>
+            </nav> -->
+
+            <!-- Mobile Menu -->
+            <!-- <nav id="mobileMenu" class="mobile-menu lg:hidden border-t border-gray-200">
+                <ul class="py-4 space-y-2">
+                    <li><a href="#home" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">गृहपृष्ठ / Home</a></li>
+                    <li><a href="#about" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">परिचय / Introduction</a></li>
+                    <li><a href="#services" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">सेवाहरू / Services</a></li>
+                    <li><a href="#notice" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">सूचना / Notice</a></li>
+                    <li><a href="#forms" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">फारमहरू / Forms</a></li>
+                    <li><a href="#contact" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">सम्पर्क / Contact</a></li>
+                    <li><a href="#gallery" class="block px-4 py-2 text-gray-700 hover:bg-blue-50 rounded font-medium">ग्यालेरी / Gallery</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header> -->
+
+    <!-- Main Content Wrapper -->
+    <main class="site-main">
+
+        <!-- Hero Section / Officials Photo -->
+         <div id="hero"></div>
+        <!-- <section id="home" class="relative bg-gradient-to-r from-blue-700 via-blue-600 to-blue-700 py-12">
+            <div class="container mx-auto px-4"> -->
+                <!-- Welcome Banner -->
+                <!-- <div class="text-center text-white mb-8">
+                    <h2 class="text-3xl md:text-5xl font-bold mb-4">वडा कार्यालय नं. ५ मा स्वागत छ</h2>
+                    <h3 class="text-xl md:text-3xl font-semibold mb-2">Welcome to Ward Office No. 5</h3>
+                    <p class="text-base md:text-lg text-blue-100 max-w-3xl mx-auto">सेवा, समृद्धि र विकासको लागि प्रतिबद्ध | Committed to Service, Prosperity and Development</p>
+                </div> -->
+
+                <!-- Officials Group Photo -->
+                <!-- <div class="max-w-6xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-8">
+                    <h3 class="text-2xl font-bold text-blue-900 text-center mb-6">वडा पदाधिकारीहरू / Ward Officials</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 md:gap-6"> -->
+                        <!-- Official 1 -->
+                        <!-- <div class="text-center">
+                            <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-gradient-to-br from-blue-400 to-blue-600 rounded-full mb-3 flex items-center justify-center shadow-lg">
+                                <span class="text-3xl md:text-4xl text-white">👤</span>
+                            </div>
+                            <h4 class="font-semibold text-sm md:text-base text-gray-800">राम कुमार शर्मा</h4>
+                            <p class="text-xs md:text-sm text-blue-600">वडा अध्यक्ष</p>
+                            <p class="text-xs text-gray-500">Ward President</p>
+                        </div> -->
+                        <!-- Official 2 -->
+                        <!-- <div class="text-center">
+                            <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-gradient-to-br from-green-400 to-green-600 rounded-full mb-3 flex items-center justify-center shadow-lg">
+                                <span class="text-3xl md:text-4xl text-white">👤</span>
+                            </div>
+                            <h4 class="font-semibold text-sm md:text-base text-gray-800">सीता देवी यादव</h4>
+                            <p class="text-xs md:text-sm text-green-600">उपाध्यक्ष</p>
+                            <p class="text-xs text-gray-500">Vice President</p>
+                        </div> -->
+                        <!-- Official 3 -->
+                        <!-- <div class="text-center">
+                            <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-gradient-to-br from-purple-400 to-purple-600 rounded-full mb-3 flex items-center justify-center shadow-lg">
+                                <span class="text-3xl md:text-4xl text-white">👤</span>
+                            </div>
+                            <h4 class="font-semibold text-sm md:text-base text-gray-800">मोहन प्रसाद गुप्ता</h4>
+                            <p class="text-xs md:text-sm text-purple-600">वडा सदस्य</p>
+                            <p class="text-xs text-gray-500">Ward Member</p>
+                        </div> -->
+                        <!-- Official 4 -->
+                        <!-- <div class="text-center">
+                            <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-gradient-to-br from-orange-400 to-orange-600 rounded-full mb-3 flex items-center justify-center shadow-lg">
+                                <span class="text-3xl md:text-4xl text-white">👤</span>
+                            </div>
+                            <h4 class="font-semibold text-sm md:text-base text-gray-800">गीता कुमारी साह</h4>
+                            <p class="text-xs md:text-sm text-orange-600">वडा सदस्य</p>
+                            <p class="text-xs text-gray-500">Ward Member</p>
+                        </div> -->
+                        <!-- Official 5 -->
+                        <!-- <div class="text-center">
+                            <div class="w-24 h-24 md:w-32 md:h-32 mx-auto bg-gradient-to-br from-red-400 to-red-600 rounded-full mb-3 flex items-center justify-center shadow-lg">
+                                <span class="text-3xl md:text-4xl text-white">👤</span>
+                            </div>
+                            <h4 class="font-semibold text-sm md:text-base text-gray-800">राजेश कुमार सिंह</h4>
+                            <p class="text-xs md:text-sm text-red-600">वडा सचिव</p>
+                            <p class="text-xs text-gray-500">Ward Secretary</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Ward Structure Section -->
+        <section id="structure" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">वडा संरचना तथा सुविधाहरू</h2>
+                    <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Ward Infrastructure & Facilities</h3>
+                    <p class="text-gray-600">हाम्रो वडामा उपलब्ध संरचना र सुविधाहरूको जानकारी</p>
+                </div>
+
+                <!-- Horizontal Scrollable Cards for Mobile -->
+                <div class="scroll-container pb-4">
+                    <div class="flex lg:grid lg:grid-cols-4 gap-6 lg:gap-6" style="min-width: max-content;">
+                        <!-- Card 1 - Parking -->
+                        <div class="flex-shrink-0 w-72 lg:w-auto bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                            <div class="h-48 bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center">
+                                <span class="text-7xl">🅿️</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">पार्किङ सुविधा</h3>
+                                <p class="text-sm text-gray-600 mb-1">Parking Facility</p>
+                                <p class="text-sm text-gray-500">आधुनिक पार्किङ व्यवस्था</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 - Basketball -->
+                        <div class="flex-shrink-0 w-72 lg:w-auto bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                            <div class="h-48 bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center">
+                                <span class="text-7xl">🏀</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">बास्केटबल कोर्ट</h3>
+                                <p class="text-sm text-gray-600 mb-1">Basketball Court</p>
+                                <p class="text-sm text-gray-500">खेलकुद सुविधा</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 - Cycle Track -->
+                        <div class="flex-shrink-0 w-72 lg:w-auto bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                            <div class="h-48 bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center">
+                                <span class="text-7xl">🚴</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">साइकल ट्र्याक</h3>
+                                <p class="text-sm text-gray-600 mb-1">Cycle Track</p>
+                                <p class="text-sm text-gray-500">पर्यावरण मैत्री यातायात</p>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 - Road -->
+                        <div class="flex-shrink-0 w-72 lg:w-auto bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                            <div class="h-48 bg-gradient-to-br from-gray-500 to-gray-700 flex items-center justify-center">
+                                <span class="text-7xl">🛣️</span>
+                            </div>
+                            <div class="p-5">
+                                <h3 class="text-xl font-bold text-gray-800 mb-2">सडक संरचना</h3>
+                                <p class="text-sm text-gray-600 mb-1">Road Infrastructure</p>
+                                <p class="text-sm text-gray-500">पक्की सडक सञ्जाल</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ward President Profile Section -->
+        <!-- <section id="president" class="py-16 bg-gradient-to-br from-blue-50 to-blue-100">
+            <div class="container mx-auto px-4">
+                <div class="max-w-5xl mx-auto bg-white rounded-2xl shadow-2xl overflow-hidden">
+                    <div class="md:flex">
+                        <!-- President Photo -->
+                        <div class="md:w-2/5 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center p-8 md:p-12">
+                            <div class="w-56 h-56 bg-white rounded-full shadow-2xl flex items-center justify-center">
+                                <span class="text-8xl">👤</span>
+                            </div>
+                        </div>
+                        <!-- President Info -->
+                        <div class="md:w-3/5 p-8 md:p-12">
+                            <div class="mb-4">
+                                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-2">राम कुमार शर्मा</h2>
+                                <h3 class="text-xl md:text-2xl font-semibold text-gray-700">Ram Kumar Sharma</h3>
+                            </div>
+                            <div class="mb-6">
+                                <p class="text-lg font-semibold text-blue-600 mb-1">वडा अध्यक्ष / Ward President</p>
+                                <p class="text-sm text-gray-500">वडा नं. ५, बीरगंज महानगरपालिका</p>
+                            </div>
+                            <p class="text-gray-700 mb-6 leading-relaxed">
+                                समुदायको सेवा र विकासमा समर्पित भएर काम गर्दै आएको छु। हाम्रो लक्ष्य वडालाई आधुनिक, स्वच्छ र समृद्ध बनाउनु हो। सबै नागरिकहरूको सहयोगमा हामी विकासको नयाँ उचाइमा पुग्नेछौं।
+                            </p>
+                            <p class="text-gray-700 mb-8 leading-relaxed">
+                                Dedicated to serving and developing our community. Our goal is to make the ward modern, clean and prosperous with the cooperation of all citizens.
+                            </p>
+                            <div class="flex flex-wrap gap-4">
+                                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition shadow-lg">
+                                    📞 सम्पर्क गर्नुहोस् / Contact
+                                </button>
+                                <button class="bg-white text-blue-600 border-2 border-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">
+                                    अन्य पदाधिकारीहरू / Other Officers
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Notice Board / Information Section (HIGH PRIORITY) -->
+        <section id="notice" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <!-- Section Header -->
+                    <div class="text-center mb-10">
+                        <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">सूचना तथा जानकारी</h2>
+                        <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Notice Board & Information</h3>
+                        <p class="text-gray-600">महत्वपूर्ण सूचना र घोषणाहरू</p>
+                    </div>
+
+                    <!-- Notice List -->
+                    <div class="space-y-4">
+                        <!-- Notice 1 - NEW/IMPORTANT -->
+                        <div class="bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-600 rounded-r-xl p-6 shadow-lg hover:shadow-xl transition">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0">
+                                    <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center text-white notice-new">
+                                        <span class="text-2xl font-bold">NEW</span>
+                                    </div>
+                                </div>
+                                <div class="flex-grow">
+                                    <div class="flex flex-wrap items-center gap-3 mb-2">
+                                        <span class="bg-red-600 text-white px-3 py-1 rounded-full text-xs font-bold">महत्वपूर्ण / IMPORTANT</span>
+                                        <span class="text-sm text-gray-600">📅 २०८१ मंसिर ३०, December 15, 2025</span>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-gray-800 mb-2">जन्म दर्ता निःशुल्क अभियान सम्बन्धी सूचना</h3>
+                                    <h4 class="text-lg font-semibold text-gray-700 mb-3">Notice Regarding Free Birth Registration Campaign</h4>
+                                    <p class="text-gray-700 mb-3">
+                                        यस वडा कार्यालयबाट आगामी पुस १ देखि १५ गतेसम्म जन्म दर्ता निःशुल्क गराउने अभियान सञ्चालन गरिने व्यहोरा सम्पूर्ण बासिन्दाहरूलाई जानकारी गराइन्छ। आवश्यक कागजात साथ कार्यालय समयमा उपस्थित हुनुहोला।
+                                    </p>
+                                    <div class="flex flex-wrap gap-3 mt-4">
+                                        <button class="bg-red-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-red-700 transition text-sm">
+                                            📄 पूर्ण सूचना हेर्नुहोस् / View Full Notice
+                                        </button>
+                                        <button class="bg-white text-red-600 border-2 border-red-600 px-5 py-2 rounded-lg font-semibold hover:bg-red-50 transition text-sm">
+                                            📥 डाउनलोड / Download PDF
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notice 2 -->
+                        <div class="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-6 shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0">
+                                    <div class="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center">
+                                        <span class="text-white text-sm font-bold text-center leading-tight">DEC<br/>10</span>
+                                    </div>
+                                </div>
+                                <div class="flex-grow">
+                                    <span class="text-sm text-gray-600 mb-2 block">📅 २०८१ मंसिर २५, December 10, 2025</span>
+                                    <h3 class="text-lg font-bold text-gray-800 mb-2">वडा समितिको बैठक सम्बन्धी सूचना</h3>
+                                    <h4 class="text-base font-semibold text-gray-700 mb-2">Ward Committee Meeting Notice</h4>
+                                    <p class="text-gray-700 text-sm mb-3">
+                                        आगामी पुस ५ गते बिहान ११ बजे वडा समितिको मासिक बैठक बस्ने भएकोले सम्पूर्ण सदस्यहरूलाई उपस्थित हुन अनुरोध गरिन्छ।
+                                    </p>
+                                    <button class="text-blue-600 font-semibold hover:text-blue-700 transition text-sm">
+                                        विस्तृत जानकारी / Read More →
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notice 3 -->
+                        <div class="bg-green-50 border-l-4 border-green-600 rounded-r-xl p-6 shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0">
+                                    <div class="w-16 h-16 bg-green-600 rounded-lg flex items-center justify-center">
+                                        <span class="text-white text-sm font-bold text-center leading-tight">DEC<br/>05</span>
+                                    </div>
+                                </div>
+                                <div class="flex-grow">
+                                    <span class="text-sm text-gray-600 mb-2 block">📅 २०८१ मंसिर २०, December 5, 2025</span>
+                                    <h3 class="text-lg font-bold text-gray-800 mb-2">सफाई अभियान कार्यक्रम घोषणा</h3>
+                                    <h4 class="text-base font-semibold text-gray-700 mb-2">Sanitation Campaign Program Announcement</h4>
+                                    <p class="text-gray-700 text-sm mb-3">
+                                        प्रत्येक शनिबार बिहान ७ बजेदेखि वडा स्तरीय सफाई अभियान सञ्चालन गरिने व्यहोरा जानकारी गराइन्छ। सबै बासिन्दाहरूको सहभागिता अपेक्षित छ।
+                                    </p>
+                                    <button class="text-green-600 font-semibold hover:text-green-700 transition text-sm">
+                                        विस्तृत जानकारी / Read More →
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Notice 4 -->
+                        <div class="bg-purple-50 border-l-4 border-purple-600 rounded-r-xl p-6 shadow-md hover:shadow-lg transition">
+                            <div class="flex items-start gap-4">
+                                <div class="flex-shrink-0">
+                                    <div class="w-16 h-16 bg-purple-600 rounded-lg flex items-center justify-center">
+                                        <span class="text-white text-sm font-bold text-center leading-tight">DEC<br/>01</span>
+                                    </div>
+                                </div>
+                                <div class="flex-grow">
+                                    <span class="text-sm text-gray-600 mb-2 block">📅 २०८१ मंसिर १६, December 1, 2025</span>
+                                    <h3 class="text-lg font-bold text-gray-800 mb-2">कर सङ्कलन तथा छुट सम्बन्धी सूचना</h3>
+                                    <h4 class="text-base font-semibold text-gray-700 mb-2">Tax Collection and Discount Notice</h4>
+                                    <p class="text-gray-700 text-sm mb-3">
+                                        पुस मसान्तभित्र सम्पत्ति कर तिर्दा २०% छुट पाइने व्यहोरा सूचित गरिन्छ। समयमै कर तिर्न सबैलाई अनुरोध गरिन्छ।
+                                    </p>
+                                    <button class="text-purple-600 font-semibold hover:text-purple-700 transition text-sm">
+                                        विस्तृत जानकारी / Read More →
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- View All Button -->
+                    <div class="text-center mt-10">
+                        <button class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-blue-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                            📋 सबै सूचना हेर्नुहोस् / View All Notices
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Citizen Services Section -->
+        <section id="services" class="py-16 bg-gradient-to-br from-blue-50 to-indigo-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">नागरिक सेवाहरू</h2>
+                    <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Citizen Services</h3>
+                    <p class="text-gray-600">वडा कार्यालयबाट उपलब्ध सेवाहरूको जानकारी</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+                    <!-- Service 1 - Birth Registration -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">👶</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">जन्म दर्ता</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Birth Registration</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">नवजात शिशुको जन्म दर्ता सेवा</p>
+                        <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 2 - Death Registration -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-gray-400 to-gray-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">🕯️</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">मृत्यु दर्ता</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Death Registration</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">मृतक व्यक्तिको मृत्यु दर्ता सेवा</p>
+                        <button class="w-full bg-gray-600 text-white py-2 rounded-lg hover:bg-gray-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 3 - Citizenship Recommendation -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-green-400 to-green-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">🪪</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">नागरिकता सिफारिस</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Citizenship Recommendation</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">नागरिकता प्राप्तिको लागि सिफारिस</p>
+                        <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 4 - Marriage Registration -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-pink-400 to-pink-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">💑</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">विवाह दर्ता</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Marriage Registration</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">विवाह दर्ता सेवा</p>
+                        <button class="w-full bg-pink-600 text-white py-2 rounded-lg hover:bg-pink-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 5 - Relationship Certificate -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">👨‍👩‍👧</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">नाता प्रमाणित</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Relationship Certificate</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">पारिवारिक नाता प्रमाणित सेवा</p>
+                        <button class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 6 - Tax Services -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">💰</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">कर तथा राजस्व</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Tax & Revenue</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">सम्पत्ति कर र अन्य सेवा</p>
+                        <button class="w-full bg-yellow-600 text-white py-2 rounded-lg hover:bg-yellow-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 7 - Land Certificate -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-orange-400 to-orange-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">🏘️</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">घर जग्गा सिफारिस</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Land Recommendation</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">घर जग्गा सम्बन्धी सिफारिस</p>
+                        <button class="w-full bg-orange-600 text-white py-2 rounded-lg hover:bg-orange-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+
+                    <!-- Service 8 - Business Registration -->
+                    <div class="bg-white rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="w-20 h-20 mx-auto bg-gradient-to-br from-indigo-400 to-indigo-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-4xl">🏢</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">व्यवसाय सिफारिस</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Business Recommendation</p>
+                        <p class="text-xs text-gray-500 text-center mb-4">व्यवसाय दर्ता सिफारिस सेवा</p>
+                        <button class="w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition text-sm font-semibold">
+                            आवेदन दिनुहोस् / Apply
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form Downloads Section -->
+        <section id="forms" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-5xl mx-auto">
+                    <div class="text-center mb-10">
+                        <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">फारम डाउनलोड</h2>
+                        <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Download Forms</h3>
+                        <p class="text-gray-600">आवश्यक फारमहरू डाउनलोड गर्नुहोस्</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Form 1 -->
+                        <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-lg p-5 shadow-md hover:shadow-xl transition border-l-4 border-blue-600">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold shadow">
+                                        PDF
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">जन्म दर्ता फारम</h3>
+                                        <p class="text-sm text-gray-600">Birth Registration Form</p>
+                                    </div>
+                                </div>
+                                <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition font-semibold text-sm shadow">
+                                    📥 Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Form 2 -->
+                        <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-lg p-5 shadow-md hover:shadow-xl transition border-l-4 border-green-600">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold shadow">
+                                        PDF
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">नागरिकता सिफारिस फारम</h3>
+                                        <p class="text-sm text-gray-600">Citizenship Form</p>
+                                    </div>
+                                </div>
+                                <button class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition font-semibold text-sm shadow">
+                                    📥 Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Form 3 -->
+                        <div class="bg-gradient-to-r from-purple-50 to-purple-100 rounded-lg p-5 shadow-md hover:shadow-xl transition border-l-4 border-purple-600">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold shadow">
+                                        PDF
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">नाता प्रमाणित फारम</h3>
+                                        <p class="text-sm text-gray-600">Relationship Certificate Form</p>
+                                    </div>
+                                </div>
+                                <button class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition font-semibold text-sm shadow">
+                                    📥 Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Form 4 -->
+                        <div class="bg-gradient-to-r from-orange-50 to-orange-100 rounded-lg p-5 shadow-md hover:shadow-xl transition border-l-4 border-orange-600">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold shadow">
+                                        PDF
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">घर जग्गा सिफारिस फारम</h3>
+                                        <p class="text-sm text-gray-600">Land Recommendation Form</p>
+                                    </div>
+                                </div>
+                                <button class="bg-orange-600 text-white px-4 py-2 rounded-lg hover:bg-orange-700 transition font-semibold text-sm shadow">
+                                    📥 Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Form 5 -->
+                        <div class="bg-gradient-to-r from-pink-50 to-pink-100 rounded-lg p-5 shadow-md hover:shadow-xl transition border-l-4 border-pink-600">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold shadow">
+                                        PDF
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">विवाह दर्ता फारम</h3>
+                                        <p class="text-sm text-gray-600">Marriage Registration Form</p>
+                                    </div>
+                                </div>
+                                <button class="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700 transition font-semibold text-sm shadow">
+                                    📥 Download
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Form 6 -->
+                        <div class="bg-gradient-to-r from-indigo-50 to-indigo-100 rounded-lg p-5 shadow-md hover:shadow-xl transition border-l-4 border-indigo-600">
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center text-white font-bold shadow">
+                                        PDF
+                                    </div>
+                                    <div>
+                                        <h3 class="font-bold text-gray-800">व्यवसाय सिफारिस फारम</h3>
+                                        <p class="text-sm text-gray-600">Business Recommendation Form</p>
+                                    </div>
+                                </div>
+                                <button class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition font-semibold text-sm shadow">
+                                    📥 Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-8">
+                        <button class="bg-blue-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-blue-700 transition shadow-lg">
+                            📂 सबै फारम हेर्नुहोस् / View All Forms
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Directory Section -->
+        <section id="directory" class="py-16 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="max-w-6xl mx-auto">
+                    <div class="text-center mb-10">
+                        <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">सम्पर्क निर्देशिका</h2>
+                        <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Contact Directory</h3>
+                        <p class="text-gray-600">वडा कार्यालयका पदाधिकारीहरूको सम्पर्क विवरण</p>
+                    </div>
+
+                    <!-- Desktop Table View -->
+                    <div class="hidden md:block bg-white rounded-xl shadow-lg overflow-hidden">
+                        <table class="w-full">
+                            <thead class="bg-gradient-to-r from-blue-600 to-blue-700 text-white">
+                                <tr>
+                                    <th class="px-6 py-4 text-left font-semibold">पद / Position</th>
+                                    <th class="px-6 py-4 text-left font-semibold">नाम / Name</th>
+                                    <th class="px-6 py-4 text-left font-semibold">फोन / Phone</th>
+                                    <th class="px-6 py-4 text-left font-semibold">इमेल / Email</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr class="hover:bg-blue-50 transition">
+                                    <td class="px-6 py-4 font-semibold text-blue-900">वडा अध्यक्ष<br/><span class="text-sm font-normal text-gray-600">Ward President</span></td>
+                                    <td class="px-6 py-4">राम कुमार शर्मा<br/><span class="text-sm text-gray-600">Ram Kumar Sharma</span></td>
+                                    <td class="px-6 py-4">📞 051-123001<br/>📱 9841234567</td>
+                                    <td class="px-6 py-4">✉️ president@ward5.gov.np</td>
+                                </tr>
+                                <tr class="hover:bg-blue-50 transition">
+                                    <td class="px-6 py-4 font-semibold text-green-900">उपाध्यक्ष<br/><span class="text-sm font-normal text-gray-600">Vice President</span></td>
+                                    <td class="px-6 py-4">सीता देवी यादव<br/><span class="text-sm text-gray-600">Sita Devi Yadav</span></td>
+                                    <td class="px-6 py-4">📞 051-123002<br/>📱 9841234568</td>
+                                    <td class="px-6 py-4">✉️ vicepresident@ward5.gov.np</td>
+                                </tr>
+                                <tr class="hover:bg-blue-50 transition">
+                                    <td class="px-6 py-4 font-semibold text-purple-900">वडा सचिव<br/><span class="text-sm font-normal text-gray-600">Ward Secretary</span></td>
+                                    <td class="px-6 py-4">राजेश कुमार सिंह<br/><span class="text-sm text-gray-600">Rajesh Kumar Singh</span></td>
+                                    <td class="px-6 py-4">📞 051-123003<br/>📱 9841234569</td>
+                                    <td class="px-6 py-4">✉️ secretary@ward5.gov.np</td>
+                                </tr>
+                                <tr class="hover:bg-blue-50 transition">
+                                    <td class="px-6 py-4 font-semibold text-orange-900">वडा सदस्य<br/><span class="text-sm font-normal text-gray-600">Ward Member</span></td>
+                                    <td class="px-6 py-4">मोहन प्रसाद गुप्ता<br/><span class="text-sm text-gray-600">Mohan Prasad Gupta</span></td>
+                                    <td class="px-6 py-4">📞 051-123004<br/>📱 9841234570</td>
+                                    <td class="px-6 py-4">✉️ member1@ward5.gov.np</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Mobile Card View -->
+                    <div class="md:hidden space-y-4">
+                        <div class="bg-white rounded-lg shadow-lg p-5">
+                            <h3 class="font-bold text-blue-900 text-lg mb-3">वडा अध्यक्ष / Ward President</h3>
+                            <p class="font-semibold text-gray-800 mb-2">राम कुमार शर्मा (Ram Kumar Sharma)</p>
+                            <p class="text-sm text-gray-600 mb-1">📞 051-123001</p>
+                            <p class="text-sm text-gray-600 mb-1">📱 9841234567</p>
+                            <p class="text-sm text-gray-600">✉️ president@ward5.gov.np</p>
+                        </div>
+
+                        <div class="bg-white rounded-lg shadow-lg p-5">
+                            <h3 class="font-bold text-green-900 text-lg mb-3">उपाध्यक्ष / Vice President</h3>
+                            <p class="font-semibold text-gray-800 mb-2">सीता देवी यादव (Sita Devi Yadav)</p>
+                            <p class="text-sm text-gray-600 mb-1">📞 051-123002</p>
+                            <p class="text-sm text-gray-600 mb-1">📱 9841234568</p>
+                            <p class="text-sm text-gray-600">✉️ vicepresident@ward5.gov.np</p>
+                        </div>
+
+                        <div class="bg-white rounded-lg shadow-lg p-5">
+                            <h3 class="font-bold text-purple-900 text-lg mb-3">वडा सचिव / Ward Secretary</h3>
+                            <p class="font-semibold text-gray-800 mb-2">राजेश कुमार सिंह (Rajesh Kumar Singh)</p>
+                            <p class="text-sm text-gray-600 mb-1">📞 051-123003</p>
+                            <p class="text-sm text-gray-600 mb-1">📱 9841234569</p>
+                            <p class="text-sm text-gray-600">✉️ secretary@ward5.gov.np</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ward Profiling Section -->
+        <section id="profile" class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">वडा प्रोफाइल</h2>
+                    <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Ward Profile</h3>
+                    <p class="text-gray-600">वडाको विस्तृत जानकारी र तथ्याङ्क</p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 max-w-7xl mx-auto">
+                    <!-- Survey Data -->
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-blue-600">
+                        <div class="w-16 h-16 mx-auto bg-blue-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-3xl">📊</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">सामान्य सर्वेक्षण</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">General Survey</p>
+                        <p class="text-xs text-gray-500 text-center mb-3">जनसंख्या तथा घरधुरी</p>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold text-blue-600">12,450</p>
+                            <p class="text-xs text-gray-500">जनसंख्या</p>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-green-600">
+                        <div class="w-16 h-16 mx-auto bg-green-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-3xl">🎓</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">शैक्षिक संस्था</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Education</p>
+                        <p class="text-xs text-gray-500 text-center mb-3">विद्यालय तथा कलेज</p>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold text-green-600">15</p>
+                            <p class="text-xs text-gray-500">संस्था</p>
+                        </div>
+                    </div>
+
+                    <!-- Medical -->
+                    <div class="bg-gradient-to-br from-red-50 to-red-100 rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-red-600">
+                        <div class="w-16 h-16 mx-auto bg-red-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-3xl">🏥</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">स्वास्थ्य संस्था</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Medical</p>
+                        <p class="text-xs text-gray-500 text-center mb-3">अस्पताल र क्लिनिक</p>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold text-red-600">8</p>
+                            <p class="text-xs text-gray-500">संस्था</p>
+                        </div>
+                    </div>
+
+                    <!-- Police -->
+                    <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-purple-600">
+                        <div class="w-16 h-16 mx-auto bg-purple-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-3xl">👮</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">सुरक्षा निकाय</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Police</p>
+                        <p class="text-xs text-gray-500 text-center mb-3">प्रहरी चौकी</p>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold text-purple-600">2</p>
+                            <p class="text-xs text-gray-500">चौकी</p>
+                        </div>
+                    </div>
+
+                    <!-- Financial -->
+                    <div class="bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-xl shadow-lg p-6 hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-yellow-600">
+                        <div class="w-16 h-16 mx-auto bg-yellow-600 rounded-full flex items-center justify-center mb-4 shadow-lg">
+                            <span class="text-3xl">💰</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-800 text-center mb-2">वित्तीय संस्था</h3>
+                        <p class="text-sm text-gray-600 text-center mb-1">Financial</p>
+                        <p class="text-xs text-gray-500 text-center mb-3">बैंक तथा सहकारी</p>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold text-yellow-600">12</p>
+                            <p class="text-xs text-gray-500">संस्था</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Gallery Section -->
+        <section id="gallery" class="py-16 bg-gradient-to-br from-gray-50 to-gray-100">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">भिडियो ग्यालेरी</h2>
+                    <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Video Gallery</h3>
+                    <p class="text-gray-600">वडाका कार्यक्रम र गतिविधिहरू</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    <!-- Video 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="relative h-48 bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center cursor-pointer group">
+                            <div class="absolute inset-0 bg-black opacity-20 group-hover:opacity-30 transition"></div>
+                            <div class="relative z-10 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                <svg class="w-8 h-8 text-red-600 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-gray-800 mb-2">वडा विकास आयोजना २०८१</h3>
+                            <p class="text-sm text-gray-600 mb-1">Ward Development Project 2025</p>
+                            <p class="text-xs text-gray-500">पूर्वाधार विकास कार्यक्रम</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-xs text-gray-500">🕐 5:23</span>
+                                <span class="text-xs text-gray-500">👁️ 1.2K views</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="relative h-48 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center cursor-pointer group">
+                            <div class="absolute inset-0 bg-black opacity-20 group-hover:opacity-30 transition"></div>
+                            <div class="relative z-10 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                <svg class="w-8 h-8 text-blue-600 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-gray-800 mb-2">सामुदायिक उत्सव २०८१</h3>
+                            <p class="text-sm text-gray-600 mb-1">Community Festival 2025</p>
+                            <p class="text-xs text-gray-500">सांस्कृतिक कार्यक्रम</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-xs text-gray-500">🕐 8:15</span>
+                                <span class="text-xs text-gray-500">👁️ 2.5K views</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                        <div class="relative h-48 bg-gradient-to-br from-green-600 to-green-800 flex items-center justify-center cursor-pointer group">
+                            <div class="absolute inset-0 bg-black opacity-20 group-hover:opacity-30 transition"></div>
+                            <div class="relative z-10 w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-xl group-hover:scale-110 transition">
+                                <svg class="w-8 h-8 text-green-600 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="font-bold text-gray-800 mb-2">सफाई अभियान कार्यक्रम</h3>
+                            <p class="text-sm text-gray-600 mb-1">Sanitation Campaign</p>
+                            <p class="text-xs text-gray-500">स्वच्छता जागरूकता</p>
+                            <div class="flex items-center justify-between mt-4">
+                                <span class="text-xs text-gray-500">🕐 3:45</span>
+                                <span class="text-xs text-gray-500">👁️ 850 views</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-10">
+                    <button class="bg-gradient-to-r from-red-600 to-red-700 text-white px-8 py-4 rounded-xl font-bold text-lg hover:from-red-700 hover:to-red-800 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                        📺 YouTube च्यानल हेर्नुहोस् / View YouTube Channel
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Media Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-3">सामाजिक सञ्जाल</h2>
+                    <h3 class="text-xl md:text-2xl font-semibold text-blue-700 mb-2">Social Media</h3>
+                    <p class="text-gray-600">हामीसँग जोडिनुहोस्</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-8 max-w-4xl mx-auto">
+                    <!-- Facebook QR -->
+                    <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl shadow-xl p-8 text-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-blue-600">
+                        <div class="w-40 h-40 mx-auto bg-white rounded-xl shadow-lg flex items-center justify-center mb-5 p-4">
+                            <div class="w-full h-full bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex items-center justify-center">
+                                <span class="text-5xl">📱</span>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="w-12 h-12 mx-auto bg-blue-600 rounded-full flex items-center justify-center mb-2 shadow-lg">
+                                <span class="text-2xl text-white">f</span>
+                            </div>
+                        </div>
+                        <h3 class="font-bold text-gray-800 text-lg mb-2">Facebook पेज</h3>
+                        <p class="text-sm text-gray-600 mb-4">QR कोड स्क्यान गर्नुहोस्</p>
+                        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition font-semibold text-sm shadow-md">
+                            Follow Us
+                        </button>
+                    </div>
+
+                    <!-- Viber QR -->
+                    <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl shadow-xl p-8 text-center hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-purple-600">
+                        <div class="w-40 h-40 mx-auto bg-white rounded-xl shadow-lg flex items-center justify-center mb-5 p-4">
+                            <div class="w-full h-full bg-gradient-to-br from-purple-400 to-purple-600 rounded-lg flex items-center justify-center">
+                                <span class="text-5xl">📞</span>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <div class="w-12 h-12 mx-auto bg-purple-600 rounded-full flex items-center justify-center mb-2 shadow-lg">
+                                <span class="text-2xl text-white">V</span>
+                            </div>
+                        </div>
+                        <h3 class="font-bold text-gray-800 text-lg mb-2">Viber समूह</h3>
+                        <p class="text-sm text-gray-600 mb-4">QR कोड स्क्यान गर्नुहोस्</p>
+                        <button class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 transition font-semibold text-sm shadow-md">
+                            Join Group
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <!-- <footer id="contact" class="bg-gradient-to-br from-gray-900 to-gray-800 text-gray-300">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                
+                <!-- About Section -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-14 h-14 bg-gradient-to-br from-blue-600 to-blue-800 rounded-full flex items-center justify-center shadow-lg">
+                            <div class="text-white text-center">
+                                <div class="text-lg font-bold">वडा</div>
+                                <div class="text-xs">नं. ५</div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold text-lg">वडा कार्यालय नं. ५</h3>
+                            <p class="text-xs text-gray-400">Ward Office No. 5</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed mb-4">
+                        बीरगंज महानगरपालिका, मधेश प्रदेश, नेपालको वडा नं. ५ मा स्वागत छ। हामी नागरिकहरूलाई गुणस्तरीय र पारदर्शी सेवा प्रदान गर्न प्रतिबद्ध छौं।
+                    </p>
+                    <p class="text-xs text-gray-500 italic">
+                        सेवा, समृद्धि र विकास
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-5 border-b-2 border-blue-600 pb-2 inline-block">महत्वपूर्ण लिङ्कहरू</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="hover:text-blue-400 transition flex items-center gap-2">▸ गृहपृष्ठ / Home</a></li>
+                        <li><a href="#about" class="hover:text-blue-400 transition flex items-center gap-2">▸ परिचय / About</a></li>
+                        <li><a href="#services" class="hover:text-blue-400 transition flex items-center gap-2">▸ सेवाहरू / Services</a></li>
+                        <li><a href="#notice" class="hover:text-blue-400 transition flex items-center gap-2">▸ सूचना / Notice</a></li>
+                        <li><a href="#forms" class="hover:text-blue-400 transition flex items-center gap-2">▸ फारम / Forms</a></li>
+                        <li><a href="#gallery" class="hover:text-blue-400 transition flex items-center gap-2">▸ ग्यालेरी / Gallery</a></li>
+                        <li><a href="https://birgunj.gov.np" class="hover:text-blue-400 transition flex items-center gap-2">▸ बीरगंज महानगर</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-5 border-b-2 border-blue-600 pb-2 inline-block">सम्पर्क विवरण</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-3">
+                            <span class="text-blue-400 text-lg">📍</span>
+                            <div>
+                                <p class="font-semibold text-white">वडा कार्यालय नं. ५</p>
+                                <p>बीरगंज महानगरपालिका</p>
+                                <p>मधेश प्रदेश, नेपाल</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-blue-400 text-lg">📞</span>
+                            <span>051-123456, 051-123457</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-blue-400 text-lg">📱</span>
+                            <span>+977-9841234567</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-blue-400 text-lg">✉️</span>
+                            <span>ward5@birgunj.gov.np</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-blue-400 text-lg">🕐</span>
+                            <span>आइत - शुक्र: 10:00 - 17:00</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Map & Social -->
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-5 border-b-2 border-blue-600 pb-2 inline-block">हाम्रो स्थान</h3>
+                    <div class="bg-gray-800 rounded-lg h-40 mb-5 overflow-hidden shadow-lg">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.5!2d84.876!3d27.123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjfCsDA3JzI0LjQiTiA4NMKwNTInMzUuNiJF!5e0!3m2!1sen!2snp!4v1234567890" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="mb-4">
+                        <p class="text-white font-semibold mb-3">सामाजिक सञ्जाल</p>
+                        <div class="flex gap-3">
+                            <a href="#" class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition shadow-lg">
+                                <span class="text-white font-bold">f</span>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition shadow-lg">
+                                <span class="text-white font-bold">t</span>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center hover:bg-red-700 transition shadow-lg">
+                                <span class="text-white font-bold">y</span>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center hover:bg-purple-700 transition shadow-lg">
+                                <span class="text-white font-bold">V</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="border-t border-gray-700">
+            <div class="container mx-auto px-4 py-6">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+                    <p>© 2025 वडा कार्यालय नं. ५, बीरगंज महानगरपालिका। सर्वाधिकार सुरक्षित।</p>
+                    <p>
+                        Developed by <span class="text-blue-400 font-semibold">Nepal Government IT Team</span> | 
+                        Powered by <span class="text-green-400 font-semibold">Digital Nepal</span>
+                    </p>
+                </div>
+                <div class="text-center mt-4 text-xs text-gray-500">
+                    <p>यो वेबसाइट नेपाल सरकारको डिजिटल नेपाल पहलअन्तर्गत विकसित गरिएको हो। सूचना प्रविधि ऐन, २०६७ अनुसार सञ्चालित।</p>
+                </div>
+            </div>
+        </div>
+    </footer> -->
+
+    <!-- JavaScript -->
+    <!-- <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on links
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll for all anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Update current date dynamically
+        function updateDate() {
+            const dateElement = document.getElementById('currentDate');
+            const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            const today = new Date();
+            dateElement.textContent = today.toLocaleDateString('en-US', options);
+        }
+        updateDate();
+
+        // Sticky header effect
+        let lastScroll = 0;
+        const header = document.querySelector('.sticky-header');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.boxShadow = '';
+            }
+            
+            lastScroll = currentScroll;
+        });
+    </script> -->
+
+</body>
+</html>
